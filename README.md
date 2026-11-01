@@ -56,3 +56,18 @@ print(cryptos_2017to2021_daily.head())
 print(cryptos_2017to2021_daily['BTC'])
 print(cryptos_2017to2021_daily['ETH'])
 ```
+
+### Chapter data
+
+Some chapters’ code examples use chapter-specific datasets rather than
+the packaged data above. These are plain files you can download directly
+into your working directory:
+
+| File | Used in | Download |
+|------------------------|------------------------|------------------------|
+| `prices-pairs-trading.csv` | Chapter 15, Python code | [prices-pairs-trading.csv](https://raw.githubusercontent.com/dppalomar/pob/master/code_examples_data/pairs-trading/prices-pairs-trading.csv) |
+| `prices-pairs-trading.RData` | Chapter 15, R code | [prices-pairs-trading.RData](https://raw.githubusercontent.com/dppalomar/pob/master/code_examples_data/pairs-trading/prices-pairs-trading.RData) |
+
+The CSV holds adjusted closing prices for EWA, EWC, KO, and PEP (2013
+onward, daily). The RData file holds the same prices as the `xts` object
+`prices_pairs`.

@@ -10,3 +10,4 @@
 ^R_buildignore$
 ^data_raw$
 ^code_examples$
+^code_examples_data$
